@@ -289,29 +289,56 @@ document.addEventListener("DOMContentLoaded", () => {
         statusMsg.className = "form-status sending";
         statusMsg.textContent = "> Establishing secure uplink...";
 
-        // Simulate network latency
-        setTimeout(() => {
-            statusMsg.textContent = "> Routing packets to server...";
+        // Collect Form Data
+        const formData = new FormData(contactForm);
+        const dataObj = Object.fromEntries(formData);
+
+        // Send real email via FormSubmit AJAX endpoint
+        fetch("https://formsubmit.co/ajax/gpraneeth.karanam@gmail.com", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "Accept": "application/json"
+            },
+            body: JSON.stringify(dataObj)
+        })
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("Network response was not ok");
+            }
+            return response.json();
+        })
+        .then(data => {
+            // Success State
+            submitBtn.disabled = false;
+            btnText.textContent = "Transmit Signal";
+            btnIcon.innerHTML = `<i class="fa-solid fa-paper-plane"></i>`;
+            
+            statusMsg.className = "form-status success";
+            statusMsg.textContent = "> SIGNAL TRANSMITTED SUCCESSFULLY. Uplink established.";
+            
+            // Clear fields
+            contactForm.reset();
+            
+            // Remove message after a delay
+            setTimeout(() => {
+                statusMsg.textContent = "";
+            }, 6000);
+        })
+        .catch(error => {
+            // Error State
+            submitBtn.disabled = false;
+            btnText.textContent = "Transmit Signal";
+            btnIcon.innerHTML = `<i class="fa-solid fa-paper-plane"></i>`;
+            
+            statusMsg.className = "form-status error";
+            statusMsg.textContent = "> ERROR: Uplink compromised. Transmission failed.";
+            console.error("Submission error:", error);
             
             setTimeout(() => {
-                // Success State
-                submitBtn.disabled = false;
-                btnText.textContent = "Transmit Signal";
-                btnIcon.innerHTML = `<i class="fa-solid fa-paper-plane"></i>`;
-                
-                statusMsg.className = "form-status success";
-                statusMsg.textContent = "> SIGNAL TRANSMITTED SUCCESSFULLY. Uplink established.";
-                
-                // Clear fields
-                contactForm.reset();
-                
-                // Remove message after a delay
-                setTimeout(() => {
-                    statusMsg.textContent = "";
-                }, 5000);
-
-            }, 1000);
-        }, 1000);
+                statusMsg.textContent = "";
+            }, 6000);
+        });
     });
 
     // -----------------------------------------
