@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karanam Gyana Praneeth | Portfolio</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Portfolio of Karanam Gyana Praneeth - Final-Year Computer Science Engineer, Cloud & AI Innovator. VIT Amaravati.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Futuristic Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="glitch-text" data-text="SYSTEM INITIALIZING">SYSTEM INITIALIZING</div>
+            <div class="loading-bar-container">
+                <div class="loading-bar"></div>
+            </div>
+            <div class="preloader-status">
+                <span class="status-text">LOADING MODULES</span>
+                <span class="status-percent">0%</span>
+            </div>
+            <div class="console-logs">
+                <div class="console-line">> Initializing cyber-core...</div>
+                <div class="console-line">> Fetching telemetry...</div>
+                <div class="console-line">> Securing connection...</div>
+                <div class="console-line">> Load complete. Welcome.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Glowing Cursor Follower -->
+    <div class="custom-cursor-dot"></div>
+    <div class="custom-cursor-glow"></div>
+
+    <!-- Background Canvas for Particles -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo-id">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">KGP</span>
+                <span class="logo-dot">.</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu-id">
+                <a href="#about" class="nav-link" id="nav-about-id">About</a>
+                <a href="#skills" class="nav-link" id="nav-skills-id">Skills</a>
+                <a href="#projects" class="nav-link" id="nav-projects-id">Projects</a>
+                <a href="#education" class="nav-link" id="nav-edu-id">Timeline</a>
+                <a href="#contact" class="nav-link" id="nav-contact-id">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="Resume.pdf" download="KGP_Resume.pdf" class="btn-cv" id="download-cv-btn">
+                    <i class="fa-solid fa-file-arrow-down"></i> Resume
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span class="badge-text">Available for Opportunities</span>
+            </div>
+            
+            <h1 class="hero-title" id="hero-title-id">
+                Hi, I'm <span class="gradient-text">Karanam Gyana Praneeth</span>
+            </h1>
+            
+            <h2 class="hero-subtitle" id="hero-subtitle-id">
+                Final-Year Computer Science Engineer <span class="divider">|</span> Cloud & AI Innovator
+            </h2>
+            
+            <p class="hero-description">
+                Building the future of software with robust cloud architectures, intelligent machine learning models, and cutting-edge IoT systems.
+            </p>
+            
+            <div class="hero-ctas">
+                <a href="#projects" class="btn btn-primary" id="hero-cta-work">
+                    <span>View My Work</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary" id="hero-cta-contact">
+                    <span>Contact Me</span>
+                </a>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse-icon">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="arrow-down"></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section scroll-reveal">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// 01. WHO I AM</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-glow"></div>
+                        <div class="avatar-ring ring-1"></div>
+                        <div class="avatar-ring ring-2"></div>
+                        <div class="avatar-frame">
+                            <img src="profile.png" alt="Karanam Gyana Praneeth Avatar" class="profile-img">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <p class="lead-text">
+                        I am a final-year B.Tech CSE student at <strong>Vellore Institute Of Technology (VIT), Amaravati</strong>. 
+                    </p>
+                    <p class="normal-text">
+                        I have a strong ability to learn, adapt quickly, and take on new challenges. I am passionate about innovation and emerging technologies, with hands-on experience across diverse domains, and eager to learn and grow in a professional environment.
+                    </p>
+
+                    <!-- Tech Stats Grid -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-num gradient-text">8.36</div>
+                            <div class="stat-lbl">VIT CGPA</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num gradient-text">3+</div>
+                            <div class="stat-lbl">Certifications</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num gradient-text">3</div>
+                            <div class="stat-lbl">Core Projects</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section scroll-reveal">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// 02. MY CAPABILITIES</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skills-category-card">
+                    <div class="category-icon-wrapper cyan-glow">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="category-title">Programming</h3>
+                    <div class="skills-list">
+                        <div class="skill-badge" data-skill="python">
+                            <i class="fa-brands fa-python skill-icon python-color"></i>
+                            <span class="skill-name">Python</span>
+                        </div>
+                        <div class="skill-badge" data-skill="java">
+                            <i class="fa-brands fa-java skill-icon java-color"></i>
+                            <span class="skill-name">Java</span>
+                        </div>
+                        <div class="skill-badge" data-skill="sql">
+                            <i class="fa-solid fa-database skill-icon sql-color"></i>
+                            <span class="skill-name">SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cloud & Apps Tools -->
+                <div class="skills-category-card">
+                    <div class="category-icon-wrapper purple-glow">
+                        <i class="fa-solid fa-cloud"></i>
+                    </div>
+                    <h3 class="category-title">Cloud & Apps</h3>
+                    <div class="skills-list">
+                        <div class="skill-badge" data-skill="aws">
+                            <i class="fa-brands fa-aws skill-icon aws-color"></i>
+                            <span class="skill-name">AWS Services</span>
+                            <div class="skill-subtext">EC2, S3, Lambda, RDS</div>
+                        </div>
+                        <div class="skill-badge" data-skill="git">
+                            <i class="fa-brands fa-git-alt skill-icon git-color"></i>
+                            <span class="skill-name">Git</span>
+                        </div>
+                        <div class="skill-badge" data-skill="vscode">
+                            <i class="fa-solid fa-circle-nodes skill-icon vscode-color"></i>
+                            <span class="skill-name">VS Code</span>
+                        </div>
+                        <div class="skill-badge" data-skill="jupyter">
+                            <i class="fa-solid fa-book-open skill-icon jupyter-color"></i>
+                            <span class="skill-name">Jupyter Notebook</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="projects-section scroll-reveal">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// 03. WHAT I'VE BUILT</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: MedBOT -->
+                <div class="project-card">
+                    <div class="project-glow"></div>
+                    <div class="project-content">
+                        <div class="project-top">
+                            <div class="project-icon-box cyan-glow-sm">
+                                <i class="fa-solid fa-robot"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/praneeth-20" target="_blank" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">MedBOT</h3>
+                        <p class="project-card-desc">
+                            An NLP-based healthcare chatbot that extracts symptoms, predicts potential conditions, and features context-aware dynamic dialogue, validation, and medical report compilation.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>spaCy</span>
+                            <span>NLTK</span>
+                            <span>Flask</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Palm Tree Detection -->
+                <div class="project-card">
+                    <div class="project-glow"></div>
+                    <div class="project-content">
+                        <div class="project-top">
+                            <div class="project-icon-box purple-glow-sm">
+                                <i class="fa-solid fa-tree"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/praneeth-20" target="_blank" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">Palm Tree Detection</h3>
+                        <p class="project-card-desc">
+                            An advanced precision agriculture object detection system targeting palm trees in high-resolution aerial imagery. Optimized via custom dataset fine-tuning and data augmentation.
+                        </p>
+                        <div class="project-tags">
+                            <span>YOLOv8</span>
+                            <span>PyTorch</span>
+                            <span>Roboflow</span>
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: BabySentinel Robot -->
+                <div class="project-card">
+                    <div class="project-glow"></div>
+                    <div class="project-content">
+                        <div class="project-top">
+                            <div class="project-icon-box pink-glow-sm">
+                                <i class="fa-solid fa-baby"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/praneeth-20" target="_blank" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-card-title">BabySentinel Robot</h3>
+                        <p class="project-card-desc">
+                            An IoT baby-monitoring robot that tracking movements autonomously, detects cry patterns, streams real-time feed, and dispatches instant Telegram alerts to guardians.
+                        </p>
+                        <div class="project-tags">
+                            <span>ESP32</span>
+                            <span>ESP32-CAM</span>
+                            <span>IoT Sensors</span>
+                            <span>Telegram API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Timeline Section -->
+    <section id="education" class="education-section scroll-reveal">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// 04. MY JOURNEY</span>
+                <h2 class="section-title">Education & Timeline</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+
+                <!-- Card 1 VIT -->
+                <div class="timeline-item left">
+                    <div class="timeline-dot-wrapper">
+                        <div class="timeline-dot cyan-glow-sm"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2022 - Present</span>
+                        <h3 class="timeline-title">B.Tech Computer Science & Engineering</h3>
+                        <h4 class="timeline-sub">Vellore Institute Of Technology (VIT), Amaravati</h4>
+                        <p class="timeline-desc">Focusing on modern cloud architectures, artificial intelligence algorithms, and core computing foundations. Earning a current Cumulative GPA of <strong>8.36 / 10</strong>.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 Narayana -->
+                <div class="timeline-item right">
+                    <div class="timeline-dot-wrapper">
+                        <div class="timeline-dot purple-glow-sm"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2020 - 2022</span>
+                        <h3 class="timeline-title">Intermediate (12th Grade)</h3>
+                        <h4 class="timeline-sub">Narayana English Medium School</h4>
+                        <p class="timeline-desc">Completed senior secondary schooling with a stellar score of <strong>86.4%</strong>, majoring in Mathematics, Physics, and Chemistry subjects.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 Sri Chaitanya -->
+                <div class="timeline-item left">
+                    <div class="timeline-dot-wrapper">
+                        <div class="timeline-dot pink-glow-sm"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2020</span>
+                        <h3 class="timeline-title">Secondary (10th Grade)</h3>
+                        <h4 class="timeline-sub">Sri Chaitanya School</h4>
+                        <p class="timeline-desc">Completed matriculation with an outstanding performance of <strong>98.83%</strong> (or 10/10 CGPA equivalent).</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications Marquee Slider -->
+            <div class="certifications-marquee-container">
+                <h3 class="marquee-title">Certifications & Credentials</h3>
+                <div class="marquee-wrapper">
+                    <div class="marquee-track">
+                        <div class="marquee-item"><i class="fa-brands fa-aws"></i> AWS Certified Solutions Architect</div>
+                        <div class="marquee-item"><i class="fa-brands fa-aws"></i> AWS Cloud Foundations</div>
+                        <div class="marquee-item"><i class="fa-solid fa-microchip"></i> Microsoft Azure AI-900</div>
+                        <div class="marquee-item"><i class="fa-solid fa-chart-line"></i> Bulls and Bears Club Member</div>
+                        <!-- Duplicated for Infinite Loop -->
+                        <div class="marquee-item"><i class="fa-brands fa-aws"></i> AWS Certified Solutions Architect</div>
+                        <div class="marquee-item"><i class="fa-brands fa-aws"></i> AWS Cloud Foundations</div>
+                        <div class="marquee-item"><i class="fa-solid fa-microchip"></i> Microsoft Azure AI-900</div>
+                        <div class="marquee-item"><i class="fa-solid fa-chart-line"></i> Bulls and Bears Club Member</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Club/Extracurricular Panel -->
+            <div class="club-card-container">
+                <div class="club-card">
+                    <div class="club-content">
+                        <div class="club-header">
+                            <i class="fa-solid fa-chart-line-up-down club-icon"></i>
+                            <h3>Bulls and Bears Club Member</h3>
+                        </div>
+                        <p>
+                            Actively engaged in financial analytics, stock market simulations, currency trading strategies, and real estate asset management portfolios. Applied programmatic analysis tools to model economic scenarios.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// 05. REACH OUT</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-panel">
+                    <h3 class="info-title">Let's build something epic together.</h3>
+                    <p class="info-desc">
+                        Whether you want to discuss cloud infrastructure design, machine learning integrations, IoT architecture, or just want to connect—feel free to drop a message!
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="detail-text">
+                                <span class="detail-label">Email</span>
+                                <div style="display: flex; align-items: center; gap: 8px;">
+                                    <a href="mailto:gpraneeth.karanam@gmail.com" class="detail-value" id="email-text">gpraneeth.karanam@gmail.com</a>
+                                    <button id="copy-email-btn" class="copy-btn" aria-label="Copy Email" style="background: none; border: none; cursor: pointer; color: var(--color-cyan); font-size: 1rem; padding: 4px; display: inline-flex; align-items: center; justify-content: center; transition: var(--transition-smooth);">
+                                        <i class="fa-regular fa-copy"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="detail-text">
+                                <span class="detail-label">Phone</span>
+                                <a href="tel:+918008345930" class="detail-value">+91-8008345930</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/gpraneethk" target="_blank" aria-label="LinkedIn Profile" class="social-circle linkedin-hover"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/praneeth-20" target="_blank" aria-label="GitHub Profile" class="social-circle github-hover"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+
+                <!-- Interactive Contact Form -->
+                <div class="contact-form-panel">
+                    <form id="contact-form" class="cyber-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" required placeholder=" " autocomplete="off">
+                                <label for="name">Your Name</label>
+                                <span class="input-line"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" required placeholder=" " autocomplete="off">
+                                <label for="email">Email Address</label>
+                                <span class="input-line"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" required placeholder=" " autocomplete="off">
+                            <label for="subject">Subject</label>
+                            <span class="input-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" required placeholder=" " rows="5"></textarea>
+                            <label for="message">Message</label>
+                            <span class="input-line"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-submit" id="submit-form-btn">
+                            <span class="btn-text">Transmit Signal</span>
+                            <span class="btn-icon"><i class="fa-solid fa-paper-plane"></i></span>
+                        </button>
+                        <div class="form-status" id="form-status-msg"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="copyright">&copy; 2026 Karanam Gyana Praneeth. All systems operational.</p>
+            <p class="crafted-by">Designed & Built with <i class="fa-solid fa-heart"></i> & JS</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
