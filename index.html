@@ -3,81 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karanam Gyana Praneeth | Portfolio</title>
-    <!-- Meta Description & Social Sharing -->
-    <meta name="description" content="Portfolio of Karanam Gyana Praneeth - Computer Science Engineer, AI/ML & Generative AI Developer, Cloud Innovator. VIT Amaravati.">
+    <title>Karanam Gyana Praneeth | AI/ML &amp; Cloud Engineer</title>
+    <meta name="description" content="Portfolio of Karanam Gyana Praneeth - Computer Science Engineer building RAG applications, multi-agent AI systems, computer vision models, and AWS cloud solutions.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://praneeth-20.github.io/kgp/">
-    <meta property="og:title" content="Karanam Gyana Praneeth | AI/ML, GenAI & Cloud Portfolio">
-    <meta property="og:description" content="Computer Science Engineer building RAG applications, multi-agent AI systems, and scalable cloud architectures with Python, LangGraph, and AWS.">
+    <meta property="og:title" content="Karanam Gyana Praneeth | AI/ML &amp; Cloud Engineer">
+    <meta property="og:description" content="Building RAG applications, multi-agent AI systems, computer vision models, and scalable AWS architectures.">
     <meta property="og:image" content="https://praneeth-20.github.io/kgp/newimage.jpeg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Karanam Gyana Praneeth | AI/ML, GenAI & Cloud Portfolio">
-    <meta name="twitter:description" content="Computer Science Engineer building RAG applications, multi-agent AI systems, and scalable cloud architectures with Python, LangGraph, and AWS.">
+    <meta name="twitter:title" content="Karanam Gyana Praneeth | AI/ML &amp; Cloud Engineer">
+    <meta name="twitter:description" content="Building RAG applications, multi-agent AI systems, computer vision models, and scalable AWS architectures.">
     <meta name="twitter:image" content="https://praneeth-20.github.io/kgp/newimage.jpeg">
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306060c'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2300f0ff' stroke-opacity='0.4' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='22' fill='%2300f0ff'%3EKGP%3C/text%3E%3C/svg%3E">
-    <!-- Google Fonts -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2322d3ee'/%3E%3Cstop offset='100%25' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2305070d'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='21' fill='url(%23g)'%3EKGP%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Custom CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Futuristic Preloader -->
-    <div id="preloader" class="preloader">
-        <div class="preloader-content">
-            <div class="glitch-text" data-text="SYSTEM INITIALIZING">SYSTEM INITIALIZING</div>
-            <div class="loading-bar-container">
-                <div class="loading-bar"></div>
-            </div>
-            <div class="preloader-status">
-                <span class="status-text">LOADING MODULES</span>
-                <span class="status-percent">0%</span>
-            </div>
-            <div class="console-logs">
-                <div class="console-line">> Initializing cyber-core...</div>
-                <div class="console-line">> Fetching telemetry...</div>
-                <div class="console-line">> Securing connection...</div>
-                <div class="console-line">> Load complete. Welcome.</div>
-            </div>
-        </div>
+    <!-- Ambient Background Layer -->
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="ambient-grid"></div>
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
     </div>
 
-    <!-- Custom Glowing Cursor Follower -->
-    <div class="custom-cursor-dot"></div>
-    <div class="custom-cursor-glow"></div>
+    <!-- Scroll Progress Hairline -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    <!-- Background Canvas for Particles -->
-    <canvas id="bg-canvas"></canvas>
-
-    <!-- Header / Navbar -->
+    <!-- Navbar -->
     <header class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#hero" class="nav-logo" id="nav-logo-id">
-                <span class="logo-bracket">&lt;</span>
-                <span class="logo-text">KGP</span>
-                <span class="logo-dot">.</span>
-                <span class="logo-bracket">/&gt;</span>
+                <span class="logo-mark">K</span>
+                <span class="logo-name">KGP</span>
             </a>
-            
-            <nav class="nav-menu" id="nav-menu-id">
+
+            <nav class="nav-menu" id="nav-menu-id" aria-label="Primary Navigation">
                 <a href="#about" class="nav-link" id="nav-about-id">About</a>
                 <a href="#skills" class="nav-link" id="nav-skills-id">Skills</a>
                 <a href="#projects" class="nav-link" id="nav-projects-id">Projects</a>
-                <a href="#education" class="nav-link" id="nav-edu-id">Timeline</a>
+                <a href="#education" class="nav-link" id="nav-edu-id">Credentials</a>
                 <a href="#contact" class="nav-link" id="nav-contact-id">Contact</a>
             </nav>
 
             <div class="nav-actions">
                 <a href="Resume.pdf" download="KGP_Resume.pdf" class="btn-cv" id="download-cv-btn">
-                    <i class="fa-solid fa-file-arrow-down"></i> Resume
+                    <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                    <span>Resume</span>
                 </a>
-                <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav-menu-id">
+                <button type="button" class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav-menu-id">
                     <span class="bar"></span>
                     <span class="bar"></span>
                     <span class="bar"></span>
@@ -86,456 +63,438 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-        <div class="hero-container">
-            <div class="hero-badge">
-                <span class="badge-dot"></span>
-                <span class="badge-text">Available for Opportunities</span>
-            </div>
-            
-            <h1 class="hero-title" id="hero-title-id">
-                Hi, I'm <span class="gradient-text">Karanam Gyana Praneeth</span>
-            </h1>
-            
-            <h2 class="hero-subtitle" id="hero-subtitle-id">
-                Computer Science Engineer <span class="divider">|</span> AI/ML, GenAI & Cloud Innovator
-            </h2>
-            
-            <p class="hero-description">
-                Building practical software, RAG applications, multi-agent AI systems, and scalable cloud architectures with Python, LangGraph, and AWS.
-            </p>
-            
-            <div class="hero-ctas">
-                <a href="#projects" class="btn btn-primary" id="hero-cta-work">
-                    <span>View My Work</span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-                <a href="#contact" class="btn btn-secondary" id="hero-cta-contact">
-                    <span>Contact Me</span>
-                </a>
-            </div>
-
-            <!-- Scroll Indicator -->
-            <div class="scroll-indicator">
-                <a href="#about" aria-label="Scroll Down">
-                    <span class="mouse-icon">
-                        <span class="wheel"></span>
-                    </span>
-                    <span class="arrow-down"></span>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Me Section -->
-    <section id="about" class="about-section scroll-reveal">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-tag">// 01. WHO I AM</span>
-                <h2 class="section-title">About Me</h2>
-                <div class="title-line"></div>
-            </div>
-
-            <div class="about-grid">
-                <div class="about-visual">
-                    <div class="avatar-wrapper">
-                        <div class="avatar-glow"></div>
-                        <div class="avatar-ring ring-1"></div>
-                        <div class="avatar-ring ring-2"></div>
-                        <div class="avatar-frame">
-                            <img src="newimage.jpeg" alt="Karanam Gyana Praneeth Avatar" class="profile-img">
-                        </div>
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">Available for Software &amp; AI/ML Roles</span>
                     </div>
-                </div>
-                
-                <div class="about-content">
-                    <p class="lead-text">
-                        I am a Computer Science engineering graduate from <strong>Vellore Institute Of Technology (VIT), Amaravati</strong>. 
-                    </p>
-                    <p class="normal-text">
-                        I have experience in <strong>Python, AI/ML, Generative AI, and cloud technologies</strong>. I have built projects involving <strong>RAG applications and AI-driven solutions</strong>, with an interest in developing practical software and learning modern technologies.
+
+                    <h1 class="hero-title" id="hero-title-id">
+                        Hi, I'm <span class="gradient-text">Karanam Gyana Praneeth</span>
+                    </h1>
+
+                    <p class="hero-subtitle" id="hero-subtitle-id">
+                        Computer Science Engineer building <span class="highlight-word">AI/ML</span>, <span class="highlight-word">GenAI</span> &amp; <span class="highlight-word">Cloud</span> systems.
                     </p>
 
-                    <!-- Tech Stats Grid -->
-                    <div class="stats-grid">
-                        <div class="stat-card">
-                            <div class="stat-num gradient-text">8.36</div>
-                            <div class="stat-lbl">VIT CGPA</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-num gradient-text">3</div>
-                            <div class="stat-lbl">Certifications</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-num gradient-text">3</div>
-                            <div class="stat-lbl">Core Projects</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills-section scroll-reveal">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-tag">// 02. MY CAPABILITIES</span>
-                <h2 class="section-title">Skills & Technologies</h2>
-                <div class="title-line"></div>
-            </div>
-
-            <div class="skills-grid">
-                <!-- Programming Languages -->
-                <div class="skills-category-card">
-                    <div class="category-icon-wrapper cyan-glow">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <h3 class="category-title">Programming Languages</h3>
-                    <div class="skills-list">
-                        <div class="skill-badge" data-skill="python">
-                            <i class="fa-brands fa-python skill-icon python-color"></i>
-                            <span class="skill-name">Python</span>
-                        </div>
-                        <div class="skill-badge" data-skill="java">
-                            <i class="fa-brands fa-java skill-icon java-color"></i>
-                            <span class="skill-name">Java</span>
-                        </div>
-                        <div class="skill-badge" data-skill="sql">
-                            <i class="fa-solid fa-database skill-icon sql-color"></i>
-                            <span class="skill-name">SQL</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- AI / ML -->
-                <div class="skills-category-card">
-                    <div class="category-icon-wrapper purple-glow">
-                        <i class="fa-solid fa-brain"></i>
-                    </div>
-                    <h3 class="category-title">AI / ML</h3>
-                    <div class="skills-list">
-                        <div class="skill-badge" data-skill="machine-learning">
-                            <i class="fa-solid fa-gears skill-icon ai-color"></i>
-                            <span class="skill-name">Machine Learning</span>
-                        </div>
-                        <div class="skill-badge" data-skill="deep-learning">
-                            <i class="fa-solid fa-network-wired skill-icon ai-color"></i>
-                            <span class="skill-name">Deep Learning</span>
-                        </div>
-                        <div class="skill-badge" data-skill="rag">
-                            <i class="fa-solid fa-magnifying-glass-chart skill-icon langchain-color"></i>
-                            <span class="skill-name">RAG</span>
-                        </div>
-                        <div class="skill-badge" data-skill="langchain">
-                            <i class="fa-solid fa-link skill-icon langchain-color"></i>
-                            <span class="skill-name">LangChain</span>
-                        </div>
-                        <div class="skill-badge" data-skill="langgraph">
-                            <i class="fa-solid fa-diagram-project skill-icon ai-color"></i>
-                            <span class="skill-name">LangGraph</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Cloud -->
-                <div class="skills-category-card">
-                    <div class="category-icon-wrapper pink-glow">
-                        <i class="fa-solid fa-cloud"></i>
-                    </div>
-                    <h3 class="category-title">Cloud</h3>
-                    <div class="skills-list">
-                        <div class="skill-badge" data-skill="aws">
-                            <i class="fa-brands fa-aws skill-icon aws-color"></i>
-                            <span class="skill-name">AWS</span>
-                            <div class="skill-subtext">EC2, S3, Lambda, RDS</div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Developer Tools -->
-                <div class="skills-category-card">
-                    <div class="category-icon-wrapper cyan-glow">
-                        <i class="fa-solid fa-screwdriver-wrench"></i>
-                    </div>
-                    <h3 class="category-title">Developer Tools</h3>
-                    <div class="skills-list">
-                        <div class="skill-badge" data-skill="git">
-                            <i class="fa-brands fa-git-alt skill-icon git-color"></i>
-                            <span class="skill-name">Git</span>
-                        </div>
-                        <div class="skill-badge" data-skill="github">
-                            <i class="fa-brands fa-github skill-icon github-color"></i>
-                            <span class="skill-name">GitHub</span>
-                        </div>
-                        <div class="skill-badge" data-skill="vscode">
-                            <i class="fa-solid fa-circle-nodes skill-icon vscode-color"></i>
-                            <span class="skill-name">VS Code</span>
-                        </div>
-                        <div class="skill-badge" data-skill="jupyter">
-                            <i class="fa-solid fa-book-open skill-icon jupyter-color"></i>
-                            <span class="skill-name">Jupyter Notebook</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Featured Projects Section -->
-    <section id="projects" class="projects-section scroll-reveal">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-tag">// 03. WHAT I'VE BUILT</span>
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="title-line"></div>
-            </div>
-
-            <div class="projects-grid">
-                <!-- Project 1: MedBOT -->
-                <div class="project-card">
-                    <div class="project-glow"></div>
-                    <div class="project-content">
-                        <div class="project-top">
-                            <div class="project-icon-box cyan-glow-sm">
-                                <i class="fa-solid fa-robot"></i>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/praneeth-20" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                        <h3 class="project-card-title">MedBOT</h3>
-                        <p class="project-card-desc">
-                            Built a medical chatbot using a Retrieval-Augmented Generation (RAG) pipeline to provide context-aware answers from a custom knowledge base. Indexed 60+ medical articles in a FAISS vector database using HuggingFace embeddings and evaluated responses with the Ragas framework, achieving a 96% faithfulness score.
-                        </p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>LangChain</span>
-                            <span>Streamlit</span>
-                            <span>FAISS</span>
-                            <span>HuggingFace</span>
-                            <span>Groq</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2: Smart Traffic Management AI -->
-                <div class="project-card">
-                    <div class="project-glow"></div>
-                    <div class="project-content">
-                        <div class="project-top">
-                            <div class="project-icon-box purple-glow-sm">
-                                <i class="fa-solid fa-traffic-light"></i>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/praneeth-20" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                        <h3 class="project-card-title">Smart Traffic Management AI</h3>
-                        <p class="project-card-desc">
-                            Developed an AI-based traffic management system using YOLOv8, achieving 88% accuracy in real-time vehicle detection. Implemented a reinforcement learning-based signal controller to dynamically adapt traffic light timings and engineered an emergency vehicle detection module to prioritize ambulances.
-                        </p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>YOLOv8</span>
-                            <span>Reinforcement Learning</span>
-                            <span>OpenCV</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3: Agentic AI Travel Planning System -->
-                <div class="project-card">
-                    <div class="project-glow"></div>
-                    <div class="project-content">
-                        <div class="project-top">
-                            <div class="project-icon-box pink-glow-sm">
-                                <i class="fa-solid fa-plane-departure"></i>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/praneeth-20" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                        <h3 class="project-card-title">Agentic AI Travel Planning System</h3>
-                        <p class="project-card-desc">
-                            Developed a multi-agent travel planning system using LangGraph to coordinate flight search, hotel research, and itinerary generation. Integrated AviationStack for flight, airport, airline, and route workflows, with PostgreSQL checkpointing and a Streamlit interface to persist planning state.
-                        </p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>LangGraph</span>
-                            <span>LLMs</span>
-                            <span>PostgreSQL</span>
-                            <span>Tavily</span>
-                            <span>Streamlit</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education & Timeline Section -->
-    <section id="education" class="education-section scroll-reveal">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-tag">// 04. MY JOURNEY</span>
-                <h2 class="section-title">Education & Timeline</h2>
-                <div class="title-line"></div>
-            </div>
-
-            <div class="timeline-container">
-                <div class="timeline-line"></div>
-
-                <!-- Card 1 VIT -->
-                <div class="timeline-item left">
-                    <div class="timeline-dot-wrapper">
-                        <div class="timeline-dot cyan-glow-sm"></div>
-                    </div>
-                    <div class="timeline-card">
-                        <span class="timeline-date">2022 - 2026</span>
-                        <h3 class="timeline-title">B.Tech Computer Science & Engineering</h3>
-                        <h4 class="timeline-sub">Vellore Institute Of Technology (VIT), Amaravati</h4>
-                        <p class="timeline-desc">Completed B.Tech in Computer Science and Engineering, focusing on AI/ML, Generative AI, cloud architectures, and core computing foundations. Cumulative GPA of <strong>8.36 / 10</strong>.</p>
-                    </div>
-                </div>
-
-                <!-- Card 2 Narayana -->
-                <div class="timeline-item right">
-                    <div class="timeline-dot-wrapper">
-                        <div class="timeline-dot purple-glow-sm"></div>
-                    </div>
-                    <div class="timeline-card">
-                        <span class="timeline-date">2020 - 2022</span>
-                        <h3 class="timeline-title">Intermediate (12th Grade)</h3>
-                        <h4 class="timeline-sub">Narayana English Medium School, Paradesipalem, Vizag</h4>
-                        <p class="timeline-desc">Completed senior secondary schooling with a score of <strong>86.4%</strong>, majoring in Mathematics, Physics, and Chemistry subjects.</p>
-                    </div>
-                </div>
-
-                <!-- Card 3 Sri Chaitanya -->
-                <div class="timeline-item left">
-                    <div class="timeline-dot-wrapper">
-                        <div class="timeline-dot pink-glow-sm"></div>
-                    </div>
-                    <div class="timeline-card">
-                        <span class="timeline-date">2020</span>
-                        <h3 class="timeline-title">Secondary (10th Grade)</h3>
-                        <h4 class="timeline-sub">Sri Chaitanya School, Vizianagaram</h4>
-                        <p class="timeline-desc">Completed matriculation with an outstanding performance of <strong>98.83%</strong>.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Certifications Marquee Slider -->
-            <div class="certifications-marquee-container">
-                <h3 class="marquee-title">Certification & Training</h3>
-                <div class="marquee-wrapper">
-                    <div class="marquee-track">
-                        <div class="marquee-item"><i class="fa-solid fa-microchip"></i> Microsoft Certified: Azure AI Fundamentals (AI-900) – Microsoft</div>
-                        <div class="marquee-item"><i class="fa-brands fa-aws"></i> AWS Academy Graduate – Cloud Architecting – Amazon Web Services</div>
-                        <div class="marquee-item"><i class="fa-brands fa-aws"></i> AWS Academy Graduate – Cloud Foundations – Amazon Web Services</div>
-                        <!-- Duplicated for Infinite Loop -->
-                        <div class="marquee-item"><i class="fa-solid fa-microchip"></i> Microsoft Certified: Azure AI Fundamentals (AI-900) – Microsoft</div>
-                        <div class="marquee-item"><i class="fa-brands fa-aws"></i> AWS Academy Graduate – Cloud Architecting – Amazon Web Services</div>
-                        <div class="marquee-item"><i class="fa-brands fa-aws"></i> AWS Academy Graduate – Cloud Foundations – Amazon Web Services</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section scroll-reveal">
-        <div class="section-container">
-            <div class="section-header">
-                <span class="section-tag">// 05. REACH OUT</span>
-                <h2 class="section-title">Get In Touch</h2>
-                <div class="title-line"></div>
-            </div>
-
-            <div class="contact-grid">
-                <div class="contact-info-panel">
-                    <h3 class="info-title">Let's build something epic together.</h3>
-                    <p class="info-desc">
-                        Whether you want to discuss Generative AI & RAG pipelines, multi-agent systems, machine learning, or cloud architectures—feel free to drop a message!
+                    <p class="hero-description">
+                        B.Tech CSE graduate from VIT Amaravati focused on RAG pipelines, multi-agent LangGraph workflows, real-time computer vision, and AWS infrastructure.
                     </p>
-                    
-                    <div class="contact-details">
-                        <div class="detail-item">
-                            <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
-                            <div class="detail-text">
-                                <span class="detail-label">Email</span>
-                                <div class="email-copy-row">
-                                    <a href="mailto:gpraneeth.karanam@gmail.com" class="detail-value" id="email-text">gpraneeth.karanam@gmail.com</a>
-                                    <button type="button" id="copy-email-btn" class="copy-btn" aria-label="Copy Email">
-                                        <i class="fa-regular fa-copy"></i>
-                                    </button>
+
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary" id="hero-cta-work">
+                            <span>Explore Projects</span>
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="hero-cta-contact">
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/praneeth-20" target="_blank" rel="noopener noreferrer" class="hero-social-pill">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            <span>github.com/praneeth-20</span>
+                        </a>
+                        <a href="https://linkedin.com/in/gpraneethk" target="_blank" rel="noopener noreferrer" class="hero-social-pill">
+                            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Spotlight Card -->
+                <div class="hero-card-wrap">
+                    <div class="spotlight-card hero-profile-card">
+                        <div class="hero-card-top">
+                            <div class="portrait-ring">
+                                <img src="newimage.jpeg" alt="Karanam Gyana Praneeth" class="portrait-img">
+                            </div>
+                            <div class="hero-card-identity">
+                                <span class="card-role-tag">B.Tech CSE · VIT Amaravati</span>
+                                <h2 class="card-name">Karanam Gyana Praneeth</h2>
+                                <p class="card-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Andhra Pradesh, India</p>
+                            </div>
+                        </div>
+
+                        <div class="hero-metrics">
+                            <div class="metric-box">
+                                <span class="metric-val">8.36</span>
+                                <span class="metric-lbl">VIT CGPA</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-val">96%</span>
+                                <span class="metric-lbl">RAG Faithfulness</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-val">88%</span>
+                                <span class="metric-lbl">YOLOv8 Acc</span>
+                            </div>
+                        </div>
+
+                        <div class="hero-card-stack">
+                            <span class="stack-label">Core Stack</span>
+                            <div class="stack-pills">
+                                <span>Python</span>
+                                <span>LangChain</span>
+                                <span>LangGraph</span>
+                                <span>FAISS</span>
+                                <span>AWS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Skills Bento Section -->
+        <section id="about" class="bento-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-eyebrow">01 · Profile &amp; Capabilities</span>
+                    <h2 class="section-title">Engineering Focus &amp; Stack</h2>
+                </div>
+
+                <div class="bento-grid">
+                    <!-- About Bio Card -->
+                    <div class="spotlight-card bento-card bento-about">
+                        <div class="bento-card-header">
+                            <div class="icon-chip cyan"><i class="fa-solid fa-terminal" aria-hidden="true"></i></div>
+                            <span class="bento-kicker">About Me</span>
+                        </div>
+                        <p class="bento-lead">
+                            Computer Science engineering graduate from <strong>Vellore Institute of Technology (VIT), Amaravati</strong>.
+                        </p>
+                        <p class="bento-copy">
+                            I specialize in Python, Machine Learning, Generative AI, and AWS cloud services—turning research ideas into practical software with measurable accuracy, stateful agent orchestration, and clean interfaces.
+                        </p>
+                    </div>
+
+                    <!-- Cloud Highlight Card -->
+                    <div class="spotlight-card bento-card bento-cloud">
+                        <div class="bento-card-header">
+                            <div class="icon-chip indigo"><i class="fa-brands fa-aws" aria-hidden="true"></i></div>
+                            <span class="bento-kicker">Cloud Architecture</span>
+                        </div>
+                        <h3 class="bento-title">AWS &amp; Azure Certified</h3>
+                        <p class="bento-copy-sm">Hands-on infrastructure across compute, storage, serverless functions, and managed relational databases.</p>
+                        <div class="aws-services">
+                            <span>EC2</span>
+                            <span>S3</span>
+                            <span>Lambda</span>
+                            <span>RDS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills Bento Row -->
+                <div id="skills" class="skills-bento">
+                    <div class="spotlight-card bento-card skill-group">
+                        <div class="bento-card-header">
+                            <div class="icon-chip cyan"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+                            <h3 class="skill-group-title">Programming Languages</h3>
+                        </div>
+                        <div class="skill-chips">
+                            <div class="skill-chip"><i class="fa-brands fa-python python-color" aria-hidden="true"></i><span>Python</span></div>
+                            <div class="skill-chip"><i class="fa-brands fa-java java-color" aria-hidden="true"></i><span>Java</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-database sql-color" aria-hidden="true"></i><span>SQL</span></div>
+                        </div>
+                    </div>
+
+                    <div class="spotlight-card bento-card skill-group">
+                        <div class="bento-card-header">
+                            <div class="icon-chip violet"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+                            <h3 class="skill-group-title">AI / ML &amp; GenAI</h3>
+                        </div>
+                        <div class="skill-chips">
+                            <div class="skill-chip"><i class="fa-solid fa-gears ai-color" aria-hidden="true"></i><span>Machine Learning</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-network-wired ai-color" aria-hidden="true"></i><span>Deep Learning</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-magnifying-glass-chart cyan-color" aria-hidden="true"></i><span>RAG</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-link cyan-color" aria-hidden="true"></i><span>LangChain</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-diagram-project indigo-color" aria-hidden="true"></i><span>LangGraph</span></div>
+                        </div>
+                    </div>
+
+                    <div class="spotlight-card bento-card skill-group">
+                        <div class="bento-card-header">
+                            <div class="icon-chip emerald"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></div>
+                            <h3 class="skill-group-title">Developer Tools</h3>
+                        </div>
+                        <div class="skill-chips">
+                            <div class="skill-chip"><i class="fa-brands fa-git-alt git-color" aria-hidden="true"></i><span>Git</span></div>
+                            <div class="skill-chip"><i class="fa-brands fa-github github-color" aria-hidden="true"></i><span>GitHub</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-laptop-code vscode-color" aria-hidden="true"></i><span>VS Code</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-book-open jupyter-color" aria-hidden="true"></i><span>Jupyter Notebook</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header section-header-row">
+                    <div>
+                        <span class="section-eyebrow">02 · Featured Work</span>
+                        <h2 class="section-title">Selected Projects</h2>
+                    </div>
+                    <a href="https://github.com/praneeth-20" target="_blank" rel="noopener noreferrer" class="btn-outline-sm">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        <span>View GitHub Profile</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: MedBOT -->
+                    <article class="spotlight-card project-card">
+                        <div class="project-visual visual-rag" aria-hidden="true">
+                            <div class="visual-badge">RAG Evaluation · 96% Faithfulness</div>
+                            <div class="pipeline-flow">
+                                <span class="node">60+ Articles</span>
+                                <span class="flow-arrow">&rarr;</span>
+                                <span class="node node-accent">FAISS</span>
+                                <span class="flow-arrow">&rarr;</span>
+                                <span class="node">Groq LLM</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-card-title">MedBOT</h3>
+                            <p class="project-card-desc">
+                                Built a medical chatbot using a Retrieval-Augmented Generation (RAG) pipeline for context-aware answers from a custom knowledge base. Indexed 60+ medical articles in FAISS with HuggingFace embeddings and evaluated with Ragas, achieving a 96% faithfulness score.
+                            </p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>LangChain</span>
+                                <span>Streamlit</span>
+                                <span>FAISS</span>
+                                <span>HuggingFace</span>
+                                <span>Groq</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Smart Traffic Management AI -->
+                    <article class="spotlight-card project-card">
+                        <div class="project-visual visual-cv" aria-hidden="true">
+                            <div class="visual-badge">YOLOv8 · 88% Detection Accuracy</div>
+                            <div class="pipeline-flow">
+                                <span class="node">OpenCV Feed</span>
+                                <span class="flow-arrow">&rarr;</span>
+                                <span class="node node-indigo">RL Signal</span>
+                                <span class="flow-arrow">&rarr;</span>
+                                <span class="node">Ambulance Priority</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-card-title">Smart Traffic Management AI</h3>
+                            <p class="project-card-desc">
+                                Developed an AI traffic management system with YOLOv8, reaching 88% accuracy in real-time vehicle detection. Implemented a reinforcement learning signal controller to adapt timings dynamically and an emergency vehicle module to prioritize ambulances.
+                            </p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>YOLOv8</span>
+                                <span>Reinforcement Learning</span>
+                                <span>OpenCV</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Agentic AI Travel Planning System -->
+                    <article class="spotlight-card project-card">
+                        <div class="project-visual visual-agent" aria-hidden="true">
+                            <div class="visual-badge">Stateful Multi-Agent · LangGraph</div>
+                            <div class="pipeline-flow">
+                                <span class="node">AviationStack</span>
+                                <span class="flow-arrow">&rarr;</span>
+                                <span class="node node-violet">LangGraph</span>
+                                <span class="flow-arrow">&rarr;</span>
+                                <span class="node">PostgreSQL</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-card-title">Agentic AI Travel Planning System</h3>
+                            <p class="project-card-desc">
+                                Engineered a multi-agent travel planner using LangGraph to coordinate flight search, hotel research, and itinerary creation. Integrated AviationStack for route and airline workflows alongside PostgreSQL checkpointing and a Streamlit interface.
+                            </p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>LangGraph</span>
+                                <span>LLMs</span>
+                                <span>PostgreSQL</span>
+                                <span>Tavily</span>
+                                <span>Streamlit</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section id="education" class="credentials-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-eyebrow">03 · Background</span>
+                    <h2 class="section-title">Education &amp; Certifications</h2>
+                </div>
+
+                <div class="credentials-grid">
+                    <div class="timeline-track">
+                        <article class="spotlight-card timeline-card">
+                            <div class="timeline-dot dot-cyan"></div>
+                            <span class="timeline-date">2022 – 2026</span>
+                            <h3 class="timeline-title">B.Tech Computer Science &amp; Engineering</h3>
+                            <p class="timeline-sub">Vellore Institute Of Technology (VIT), Amaravati</p>
+                            <p class="timeline-desc">Focus on AI/ML, Generative AI, cloud architectures, and core computing foundations. Cumulative GPA: <strong>8.36 / 10</strong>.</p>
+                        </article>
+
+                        <article class="spotlight-card timeline-card">
+                            <div class="timeline-dot dot-indigo"></div>
+                            <span class="timeline-date">2020 – 2022</span>
+                            <h3 class="timeline-title">Intermediate (12th Grade)</h3>
+                            <p class="timeline-sub">Narayana English Medium School, Paradesipalem, Vizag</p>
+                            <p class="timeline-desc">Completed senior secondary schooling in Mathematics, Physics, and Chemistry with <strong>86.4%</strong>.</p>
+                        </article>
+
+                        <article class="spotlight-card timeline-card">
+                            <div class="timeline-dot dot-violet"></div>
+                            <span class="timeline-date">2020</span>
+                            <h3 class="timeline-title">Secondary (10th Grade)</h3>
+                            <p class="timeline-sub">Sri Chaitanya School, Vizianagaram</p>
+                            <p class="timeline-desc">Completed matriculation with <strong>98.83%</strong>.</p>
+                        </article>
+                    </div>
+
+                    <div class="certs-column">
+                        <h3 class="certs-title">Verified Certifications</h3>
+                        <div class="certs-stack">
+                            <div class="spotlight-card cert-card">
+                                <div class="cert-icon icon-chip cyan"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
+                                <div class="cert-info">
+                                    <span class="cert-issuer">Microsoft Certified</span>
+                                    <h4 class="cert-name">Azure AI Fundamentals (AI-900)</h4>
+                                </div>
+                            </div>
+
+                            <div class="spotlight-card cert-card">
+                                <div class="cert-icon icon-chip indigo"><i class="fa-brands fa-aws" aria-hidden="true"></i></div>
+                                <div class="cert-info">
+                                    <span class="cert-issuer">Amazon Web Services</span>
+                                    <h4 class="cert-name">AWS Academy Graduate – Cloud Architecting</h4>
+                                </div>
+                            </div>
+
+                            <div class="spotlight-card cert-card">
+                                <div class="cert-icon icon-chip violet"><i class="fa-brands fa-aws" aria-hidden="true"></i></div>
+                                <div class="cert-info">
+                                    <span class="cert-issuer">Amazon Web Services</span>
+                                    <h4 class="cert-name">AWS Academy Graduate – Cloud Foundations</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-eyebrow">04 · Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="spotlight-card contact-info-card">
+                        <h3 class="info-title">Let's work together</h3>
+                        <p class="info-desc">
+                            Looking for roles in AI/ML, Generative AI, and Cloud/Software Engineering. Feel free to send a message or reach out directly.
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Email</span>
+                                    <div class="email-copy-row">
+                                        <a href="mailto:gpraneeth.karanam@gmail.com" class="detail-value" id="email-text">gpraneeth.karanam@gmail.com</a>
+                                        <button type="button" id="copy-email-btn" class="copy-btn" aria-label="Copy Email">
+                                            <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Phone</span>
+                                    <a href="tel:+918008345930" class="detail-value">+91-8008345930</a>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="detail-item">
-                            <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
-                            <div class="detail-text">
-                                <span class="detail-label">Phone</span>
-                                <a href="tel:+918008345930" class="detail-value">+91-8008345930</a>
-                            </div>
+                        <div class="social-links">
+                            <a href="https://linkedin.com/in/gpraneethk" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="social-circle">
+                                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://github.com/praneeth-20" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="social-circle">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            </a>
                         </div>
                     </div>
 
-                    <div class="social-links">
-                        <a href="https://linkedin.com/in/gpraneethk" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="social-circle linkedin-hover"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="https://github.com/praneeth-20" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="social-circle github-hover"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
+                    <div class="spotlight-card contact-form-card">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe" autocomplete="name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" required placeholder="john@company.com" autocomplete="email">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required placeholder="Role, project, or collaboration" autocomplete="off">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" required placeholder="Tell me about the role or project..." rows="5"></textarea>
+                            </div>
 
-                <!-- Interactive Contact Form -->
-                <div class="contact-form-panel">
-                    <form id="contact-form" class="cyber-form">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <input type="text" id="name" name="name" required placeholder=" " autocomplete="off">
-                                <label for="name">Your Name</label>
-                                <span class="input-line"></span>
-                            </div>
-                            <div class="form-group">
-                                <input type="email" id="email" name="email" required placeholder=" " autocomplete="off">
-                                <label for="email">Email Address</label>
-                                <span class="input-line"></span>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" id="subject" name="subject" required placeholder=" " autocomplete="off">
-                            <label for="subject">Subject</label>
-                            <span class="input-line"></span>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" required placeholder=" " rows="5"></textarea>
-                            <label for="message">Message</label>
-                            <span class="input-line"></span>
-                        </div>
-                        
-                        <button type="submit" class="btn btn-submit" id="submit-form-btn">
-                            <span class="btn-text">Transmit Signal</span>
-                            <span class="btn-icon"><i class="fa-solid fa-paper-plane"></i></span>
-                        </button>
-                        <div class="form-status" id="form-status-msg"></div>
-                    </form>
+                            <button type="submit" class="btn btn-primary btn-submit" id="submit-form-btn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-icon"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></span>
+                            </button>
+                            <div class="form-status" id="form-status-msg" role="status" aria-live="polite"></div>
+                        </form>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="footer-container">
-            <p class="copyright">&copy; 2026 Karanam Gyana Praneeth. All systems operational.</p>
-            <p class="crafted-by">Designed & Built with <i class="fa-solid fa-heart"></i> & JS</p>
+            <p class="copyright">&copy; 2026 Karanam Gyana Praneeth</p>
+            <div class="footer-links">
+                <a href="https://github.com/praneeth-20" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://linkedin.com/in/gpraneethk" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="#hero">Back to top</a>
+            </div>
         </div>
     </footer>
 
-    <!-- Custom Script -->
     <script src="script.js"></script>
 </body>
 </html>
