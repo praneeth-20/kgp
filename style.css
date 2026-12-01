@@ -798,6 +798,12 @@ section {
     box-shadow: 0 0 15px rgba(157, 78, 221, 0.05);
 }
 
+.pink-glow {
+    color: var(--color-pink);
+    border-color: rgba(255, 0, 127, 0.2);
+    box-shadow: 0 0 15px rgba(255, 0, 127, 0.05);
+}
+
 .category-title {
     font-size: 1.4rem;
     font-weight: 600;
@@ -832,6 +838,11 @@ section {
     box-shadow: var(--glow-purple);
 }
 
+.skills-category-card:nth-child(3) .skill-badge:hover {
+    border-color: var(--color-pink);
+    box-shadow: var(--glow-pink);
+}
+
 .skill-icon {
     font-size: 1.1rem;
     margin-right: 8px;
@@ -852,8 +863,11 @@ section {
 .python-color { color: #3776AB; }
 .java-color { color: #007396; }
 .sql-color { color: #F29111; }
+.ai-color { color: #9d4edd; }
+.langchain-color { color: #00f0ff; }
 .aws-color { color: #FF9900; }
 .git-color { color: #F05032; }
+.github-color { color: #f0f0f5; }
 .vscode-color { color: #007ACC; }
 .jupyter-color { color: #F37626; }
 
