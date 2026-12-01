@@ -1,38 +1,59 @@
 document.addEventListener("DOMContentLoaded", () => {
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
     // -----------------------------------------
     // 1. PRELOADER ANIMATION
     // -----------------------------------------
     const preloader = document.getElementById("preloader");
     const percentEl = document.querySelector(".status-percent");
     const bar = document.querySelector(".loading-bar");
-    
-    let progress = 0;
-    const intervalTime = 15; // ms
-    const increment = 1;
-    
-    const preloaderInterval = setInterval(() => {
-        progress += increment;
-        if (progress > 100) {
-            progress = 100;
-            clearInterval(preloaderInterval);
-            
-            // Fade out preloader
-            setTimeout(() => {
-                preloader.style.opacity = 0;
-                preloader.style.visibility = "hidden";
-                document.body.style.overflow = "auto";
-                
-                // Trigger hero reveal animations
-                document.querySelector(".hero-section").classList.add("loaded");
-            }, 600);
-        }
-        
-        percentEl.textContent = `${progress}%`;
-        bar.style.width = `${progress}%`;
-    }, intervalTime);
+    const heroSection = document.querySelector(".hero-section");
 
-    // Disable scrolling during load
-    document.body.style.overflow = "hidden";
+    let hasSeenPreloader = false;
+    try {
+        hasSeenPreloader = sessionStorage.getItem("kgp_preloader_seen") === "1";
+    } catch (_) {
+        hasSeenPreloader = false;
+    }
+
+    if (!preloader || prefersReducedMotion || hasSeenPreloader) {
+        if (preloader) {
+            preloader.style.display = "none";
+            preloader.style.visibility = "hidden";
+        }
+        document.body.style.overflow = "auto";
+        if (heroSection) heroSection.classList.add("loaded");
+    } else {
+        document.body.style.overflow = "hidden";
+        let progress = 0;
+        const intervalTime = 12; // ms
+        const increment = 3;
+
+        const preloaderInterval = setInterval(() => {
+            progress += increment;
+            if (progress >= 100) {
+                progress = 100;
+                clearInterval(preloaderInterval);
+
+                try {
+                    sessionStorage.setItem("kgp_preloader_seen", "1");
+                } catch (_) {
+                    // Ignore storage errors in private browsing modes
+                }
+
+                setTimeout(() => {
+                    preloader.style.opacity = 0;
+                    preloader.style.visibility = "hidden";
+                    document.body.style.overflow = "auto";
+                    if (heroSection) heroSection.classList.add("loaded");
+                }, 250);
+            }
+
+            if (percentEl) percentEl.textContent = `${progress}%`;
+            if (bar) bar.style.width = `${progress}%`;
+        }, intervalTime);
+    }
 
 
     // -----------------------------------------
@@ -40,45 +61,57 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     const cursorDot = document.querySelector(".custom-cursor-dot");
     const cursorGlow = document.querySelector(".custom-cursor-glow");
-    
-    let mouseX = 0;
-    let mouseY = 0;
-    let currentX = 0;
-    let currentY = 0;
 
-    // Track mouse coordinates
-    document.addEventListener("mousemove", (e) => {
-        mouseX = e.clientX;
-        mouseY = e.clientY;
-        
-        cursorDot.style.left = `${mouseX}px`;
-        cursorDot.style.top = `${mouseY}px`;
-    });
+    if (finePointer && !prefersReducedMotion && cursorDot && cursorGlow) {
+        let mouseX = 0;
+        let mouseY = 0;
+        let currentX = 0;
+        let currentY = 0;
+        let cursorInitialized = false;
 
-    // Animate outer cursor glow with slight lag for smooth effect
-    function animateCursor() {
-        // Linear interpolation for smooth trailing
-        const ease = 0.15;
-        currentX += (mouseX - currentX) * ease;
-        currentY += (mouseY - currentY) * ease;
-        
-        cursorGlow.style.left = `${currentX}px`;
-        cursorGlow.style.top = `${currentY}px`;
-        
-        requestAnimationFrame(animateCursor);
+        document.addEventListener("mousemove", (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+
+            if (!cursorInitialized) {
+                currentX = mouseX;
+                currentY = mouseY;
+                cursorInitialized = true;
+                document.body.classList.add("cursor-visible");
+            } else {
+                document.body.classList.add("cursor-visible");
+            }
+
+            cursorDot.style.left = `${mouseX}px`;
+            cursorDot.style.top = `${mouseY}px`;
+        });
+
+        document.documentElement.addEventListener("mouseleave", () => {
+            document.body.classList.remove("cursor-visible");
+        });
+
+        function animateCursor() {
+            const ease = 0.15;
+            currentX += (mouseX - currentX) * ease;
+            currentY += (mouseY - currentY) * ease;
+
+            cursorGlow.style.left = `${currentX}px`;
+            cursorGlow.style.top = `${currentY}px`;
+
+            requestAnimationFrame(animateCursor);
+        }
+        animateCursor();
+
+        const hoverables = document.querySelectorAll("a, button, input, textarea, .skill-badge, .project-card, .timeline-card");
+        hoverables.forEach(item => {
+            item.addEventListener("mouseenter", () => {
+                document.body.classList.add("custom-cursor-active");
+            });
+            item.addEventListener("mouseleave", () => {
+                document.body.classList.remove("custom-cursor-active");
+            });
+        });
     }
-    animateCursor();
-
-    // Toggle active cursor state on hoverable items
-    const hoverables = document.querySelectorAll("a, button, input, textarea, .skill-badge, .project-card, .timeline-card");
-    hoverables.forEach(item => {
-        item.addEventListener("mouseenter", () => {
-            document.body.classList.add("custom-cursor-active");
-        });
-        item.addEventListener("mouseleave", () => {
-            document.body.classList.remove("custom-cursor-active");
-        });
-    });
 
 
     // -----------------------------------------
@@ -195,29 +228,61 @@ document.addEventListener("DOMContentLoaded", () => {
     // Animation Loop
     function loop() {
         ctx.clearRect(0, 0, width, height);
-        
+
         particles.forEach(p => {
-            p.update();
+            if (!prefersReducedMotion) p.update();
             p.draw();
         });
-        
+
         drawConnections();
-        requestAnimationFrame(loop);
+        if (!prefersReducedMotion) {
+            requestAnimationFrame(loop);
+        }
     }
     loop();
 
 
     // -----------------------------------------
-    // 4. NAVBAR SCROLL CLASS
+    // 4. NAVBAR SCROLL CLASS & SCROLL-SPY
     // -----------------------------------------
     const navbar = document.getElementById("navbar");
-    window.addEventListener("scroll", () => {
+    const navLinks = document.querySelectorAll(".nav-link");
+    const trackedSections = Array.from(navLinks)
+        .map(link => {
+            const targetId = link.getAttribute("href");
+            const section = targetId ? document.querySelector(targetId) : null;
+            return section ? { link, section } : null;
+        })
+        .filter(Boolean);
+
+    function updateNavState() {
         if (window.scrollY > 50) {
             navbar.classList.add("scrolled");
         } else {
             navbar.classList.remove("scrolled");
         }
-    });
+
+        const scrollPos = window.scrollY + (navbar ? navbar.offsetHeight : 0) + 120;
+        const nearBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 20;
+
+        let activeEntry = null;
+        if (nearBottom && trackedSections.length > 0) {
+            activeEntry = trackedSections[trackedSections.length - 1];
+        } else {
+            for (const entry of trackedSections) {
+                if (scrollPos >= entry.section.offsetTop) {
+                    activeEntry = entry;
+                }
+            }
+        }
+
+        trackedSections.forEach(({ link }) => {
+            link.classList.toggle("active", activeEntry ? link === activeEntry.link : false);
+        });
+    }
+
+    window.addEventListener("scroll", updateNavState, { passive: true });
+    updateNavState();
 
 
     // -----------------------------------------
@@ -225,19 +290,26 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     const mobileToggle = document.getElementById("mobile-toggle-btn");
     const navMenu = document.getElementById("nav-menu-id");
-    const navLinks = document.querySelectorAll(".nav-link");
+
+    function setMenuOpen(isOpen) {
+        navMenu.classList.toggle("active", isOpen);
+        mobileToggle.classList.toggle("active", isOpen);
+        mobileToggle.setAttribute("aria-expanded", String(isOpen));
+    }
 
     mobileToggle.addEventListener("click", () => {
-        navMenu.classList.toggle("active");
-        mobileToggle.classList.toggle("active");
+        setMenuOpen(!navMenu.classList.contains("active"));
     });
 
-    // Close menu when links are clicked
     navLinks.forEach(link => {
-        link.addEventListener("click", () => {
-            navMenu.classList.remove("active");
-            mobileToggle.classList.remove("active");
-        });
+        link.addEventListener("click", () => setMenuOpen(false));
+    });
+
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && navMenu.classList.contains("active")) {
+            setMenuOpen(false);
+            mobileToggle.focus();
+        }
     });
 
 
@@ -245,30 +317,33 @@ document.addEventListener("DOMContentLoaded", () => {
     // 6. SCROLL REVEAL ANIMATIONS (Intersection Observer)
     // -----------------------------------------
     const revealElements = document.querySelectorAll(".scroll-reveal, .timeline-item");
-    
-    const revealCallback = (entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("active");
-                // Stop observing once animation triggered for performance
-                observer.unobserve(entry.target);
-            }
+
+    if (prefersReducedMotion) {
+        revealElements.forEach(el => el.classList.add("active"));
+    } else {
+        const revealCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("active");
+                    observer.unobserve(entry.target);
+                }
+            });
+        };
+
+        const revealObserver = new IntersectionObserver(revealCallback, {
+            root: null,
+            threshold: 0.08,
+            rootMargin: "0px 0px -30px 0px"
         });
-    };
 
-    const revealObserver = new IntersectionObserver(revealCallback, {
-        root: null,
-        threshold: 0.15,
-        rootMargin: "0px 0px -50px 0px"
-    });
-
-    revealElements.forEach(el => {
-        revealObserver.observe(el);
-    });
+        revealElements.forEach(el => {
+            revealObserver.observe(el);
+        });
+    }
 
 
     // -----------------------------------------
-    // 7. CONTACT FORM SUBMISSION MOCKING
+    // 7. CONTACT FORM SUBMISSION (FormSubmit)
     // -----------------------------------------
     const contactForm = document.getElementById("contact-form");
     const submitBtn = document.getElementById("submit-form-btn");
@@ -356,23 +431,12 @@ document.addEventListener("DOMContentLoaded", () => {
                     icon.className = "fa-solid fa-check";
                     icon.style.color = "var(--color-cyan)";
                     
+                    const existingTooltip = copyEmailBtn.querySelector(".copy-tooltip");
+                    if (existingTooltip) existingTooltip.remove();
+
                     const tooltip = document.createElement("span");
+                    tooltip.className = "copy-tooltip";
                     tooltip.textContent = "Copied!";
-                    tooltip.style.position = "absolute";
-                    tooltip.style.background = "var(--color-purple)";
-                    tooltip.style.color = "#fff";
-                    tooltip.style.padding = "4px 8px";
-                    tooltip.style.borderRadius = "4px";
-                    tooltip.style.fontSize = "0.75rem";
-                    tooltip.style.fontFamily = "var(--font-mono)";
-                    tooltip.style.top = "-35px";
-                    tooltip.style.left = "50%";
-                    tooltip.style.transform = "translateX(-50%)";
-                    tooltip.style.boxShadow = "var(--glow-purple)";
-                    tooltip.style.zIndex = "100";
-                    tooltip.style.pointerEvents = "none";
-                    
-                    copyEmailBtn.style.position = "relative";
                     copyEmailBtn.appendChild(tooltip);
 
                     setTimeout(() => {
